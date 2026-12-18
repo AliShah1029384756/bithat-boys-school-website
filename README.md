@@ -41,6 +41,7 @@ The contact information shown is the Trust's published contact channel and shoul
 
 - [Al-Bi’that Trust](https://albithattrust.org/)
 - [Trust history](https://albithattrust.org/about-us/)
+- [Official Boys School profile](https://albithattrust.org/bithat-boys-high-school/)
 - [School Facebook page](https://www.facebook.com/Bithat.school/)
 - [BISE Faisalabad affiliated institutes](https://bisefsd.edu.pk/AffiliatedInstitutes.aspx)
 
