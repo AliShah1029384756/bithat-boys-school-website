@@ -117,3 +117,21 @@ body{background:#fff;color:var(--ink)}
 .gallery-lightbox-caption{position:absolute;bottom:24px;left:0;right:0;text-align:center;color:#e8dfce;font-size:10px;letter-spacing:.16em}
 body.lightbox-open{overflow:hidden}
 @media(max-width:650px){.gallery-lightbox{padding:65px 48px}.gallery-lightbox-image{max-width:100%;max-height:72vh}.gallery-lightbox-close{top:12px;right:12px}.gallery-lightbox-prev{left:6px}.gallery-lightbox-next{right:6px}}
+
+/* Principal message, current office hours and Urdu support */
+.principal-section{background:#eef1f4}.principal-inner{max-width:850px}
+.principal-inner h2{font:800 clamp(36px,4.2vw,54px)/1.08 var(--display);letter-spacing:-.04em;color:#142b45;margin:12px 0 25px}
+.principal-inner h2 em{font:italic 400 1em Georgia,serif;color:#9b7844}
+.principal-inner blockquote{margin:0;padding:24px 28px;border-left:3px solid #a88b59;background:#fff;color:#42566a;font:italic 18px/1.8 Georgia,serif}
+.principal-signoff{display:flex;flex-direction:column;gap:4px;margin:20px 0 0;color:#142b45}
+.principal-signoff strong{font:700 13px Arial,sans-serif}.principal-signoff span,.principal-draft-note{font-size:10px;color:#718092}
+.principal-draft-note{margin:12px 0 0;font-style:italic}
+.contact-hours{margin-top:20px;padding:17px 18px;background:#fff;border:1px solid #dce1e5;display:flex;flex-direction:column;gap:7px}
+.contact-hours small{font-size:8px;letter-spacing:.14em;color:#8a7657;font-weight:700}
+.contact-hours strong{font:700 18px Arial,sans-serif;color:#142b45}
+.contact-hours span{font-size:10px;line-height:1.6;color:#718092}
+.contact-hours p{margin:4px 0 0;font-size:13px;line-height:1.8;color:#42566a}
+.results-urdu{margin:12px 0 0;color:#667482;font:14px/1.9 Arial,sans-serif}
+.notice-board{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:900px){.notice-board{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.notice-board{grid-template-columns:1fr}.principal-inner blockquote{font-size:15px;padding:20px}.principal-inner h2{font-size:40px}}
