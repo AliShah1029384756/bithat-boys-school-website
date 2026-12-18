@@ -57,4 +57,27 @@
     });
   }
 
+  // Accessible school photo lightbox.
+  const galleryButtons = [...document.querySelectorAll('.gallery-image-button')];
+  const lightbox = document.getElementById('gallery-lightbox');
+  if (galleryButtons.length && lightbox) {
+    const image = lightbox.querySelector('.gallery-lightbox-image');
+    const caption = lightbox.querySelector('.gallery-lightbox-caption');
+    let current = 0;
+    const show = index => {
+      current = (index + galleryButtons.length) % galleryButtons.length;
+      const thumb = galleryButtons[current].querySelector('img');
+      image.src = thumb.currentSrc || thumb.src;
+      image.alt = thumb.alt;
+      caption.textContent = 'SCHOOL COLLECTION  ·  ' + String(current + 1).padStart(2,'0') + ' / ' + String(galleryButtons.length).padStart(2,'0');
+    };
+    const close = () => { lightbox.classList.remove('open'); lightbox.setAttribute('aria-hidden','true'); document.body.classList.remove('lightbox-open'); };
+    galleryButtons.forEach((button,index)=>button.addEventListener('click',()=>{show(index);lightbox.classList.add('open');lightbox.setAttribute('aria-hidden','false');document.body.classList.add('lightbox-open');lightbox.querySelector('.gallery-lightbox-close').focus();}));
+    lightbox.querySelector('.gallery-lightbox-close').addEventListener('click',close);
+    lightbox.querySelector('.gallery-lightbox-prev').addEventListener('click',()=>show(current-1));
+    lightbox.querySelector('.gallery-lightbox-next').addEventListener('click',()=>show(current+1));
+    lightbox.addEventListener('click',event=>{if(event.target===lightbox)close();});
+    document.addEventListener('keydown',event=>{if(!lightbox.classList.contains('open'))return;if(event.key==='Escape')close();if(event.key==='ArrowLeft')show(current-1);if(event.key==='ArrowRight')show(current+1);});
+  }
+
 })();
