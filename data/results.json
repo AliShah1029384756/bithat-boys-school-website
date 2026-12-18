@@ -1,34 +1,6 @@
 {
   "lastUpdated": null,
-  "publicationStatus": "demo_only",
-  "notice": "Fictional sample records for interface preview only. Not official school results.",
-  "records": [
-    {
-      "rollNo": "BB-DEMO-0101",
-      "name": "Ali Raza (Sample)",
-      "className": "Class 8",
-      "exam": "Annual Examination 2026",
-      "marks": 428,
-      "total": 500,
-      "grade": "A"
-    },
-    {
-      "rollNo": "BB-DEMO-0202",
-      "name": "Hassan Ahmed (Sample)",
-      "className": "Class 9",
-      "exam": "Annual Examination 2026",
-      "marks": 451,
-      "total": 550,
-      "grade": "A"
-    },
-    {
-      "rollNo": "BB-DEMO-0303",
-      "name": "Usman Tariq (Sample)",
-      "className": "Class 10",
-      "exam": "Annual Examination 2026",
-      "marks": 472,
-      "total": 600,
-      "grade": "A"
-    }
-  ]
+  "publicationStatus": "disabled_pending_school_approval",
+  "notice": "No student results are published. Enable only after explicit school approval and privacy review.",
+  "records": []
 }
