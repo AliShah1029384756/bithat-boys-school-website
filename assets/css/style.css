@@ -18,3 +18,87 @@
 .footer-contact a,.footer-contact span{font-size:11px;line-height:1.6;color:#e2eadc;overflow-wrap:anywhere}
 .footer-contact a:hover{color:#d3e2b1;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:650px){.footer-contact{grid-template-columns:1fr 1fr;gap:24px 15px;padding:24px 0}.footer-contact>div{gap:7px}.footer-contact a,.footer-contact span{font-size:10px}}
+
+
+/* Institutional visual refresh — December 2026 */
+:root{
+ --forest:#142b45;--forest2:#1d3d5e;--cream:#f2f3f4;--paper:#fff;
+ --ink:#182635;--muted:#667482;--lime:#d7c39a;--line:rgba(24,38,53,.14);
+ --serif:Georgia,'Times New Roman',serif;--sans:Arial,Helvetica,sans-serif;
+ --display:Arial,Helvetica,sans-serif
+}
+body{background:#fff;color:var(--ink)}
+.topline{background:#0d1d30;color:#e6eaf0}
+.top-dot{color:#c9b487}
+.site-header{background:#fff;border-bottom:1px solid #e1e5e9}
+.brand-copy strong{color:#142b45;letter-spacing:.055em}
+.brand-copy small{color:#667482}
+.primary-nav{color:#35475a}
+.primary-nav>a:not(.nav-contact):hover{color:#9b7844}
+.nav-contact{background:#142b45;border-radius:0}
+.nav-contact span{color:#dfc99d}
+.hero{background:#142b45}
+.hero:after{opacity:.06}
+.hero-grid{grid-template-columns:.92fr 1.08fr;gap:54px;min-height:570px}
+.hero-copy{padding:75px 0 68px}
+.hero h1{font-size:clamp(42px,4.8vw,64px);line-height:1.08;letter-spacing:-.045em}
+.hero h1 em,.section-heading h2 em,.intro-grid h2 em,.campus-copy h2 em,.results-grid h2 em,.trust-inner h2 em,.contact-grid h2 em{color:#d7c39a}
+.eyebrow{letter-spacing:.16em}
+.button{border-radius:0}
+.button-light{background:#d7c39a;color:#142b45}
+.hero-photo{height:430px;position:relative;margin:38px 0;overflow:hidden;background:#243d55;border:8px solid rgba(255,255,255,.08)}
+.hero-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.hero-photo:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(5,18,32,.78))}
+.hero-photo figcaption{position:absolute;z-index:2;bottom:0;left:0;right:0;display:flex;justify-content:space-between;gap:15px;padding:19px 18px;color:#fff;font-size:8px;font-weight:700;letter-spacing:.12em}
+.hero-footer{background:#0d1d30}
+.section-pad{padding:100px 0}
+.intro-section{background:#fff}
+.intro-grid h2,.campus-copy h2,.contact-grid h2{color:#142b45}
+.value-row{border-top:1px solid #dce1e5}
+.value-item{border-color:#dce1e5}
+.value-number{color:#9b7844}
+.learning-section{background:#f2f3f4}
+.section-heading h2{color:#142b45}
+.section-aside{color:#667482}
+.learning-card{border:1px solid #dce1e5;border-radius:0;background:#fff;box-shadow:none}
+.learning-feature{background:#142b45}
+.learning-card h3{font-family:Arial,Helvetica,sans-serif;letter-spacing:-.025em}
+.card-symbol{color:#a88b59}
+.card-foot{letter-spacing:.1em}
+.campus-section{background:#fff}
+.campus-photo{height:430px;position:relative;overflow:hidden;background:#e6e9ec}
+.campus-photo img{display:block;width:100%;height:100%;object-fit:cover}
+.campus-photo-caption{position:absolute;bottom:0;left:0;right:0;padding:18px;background:linear-gradient(transparent,rgba(8,24,40,.78));color:white;font-size:9px;font-weight:700;letter-spacing:.15em}
+.campus-facts{border-top:1px solid #dce1e5}
+.campus-facts div{border-bottom:1px solid #dce1e5}
+.button-dark{background:#142b45;border-radius:0}
+.gallery-section{background:#f2f3f4}
+.gallery-photo{background:#e2e6e9}
+.gallery-photo figcaption{letter-spacing:.12em}
+.updates-section{background:#142b45}
+.updates-panel{border:1px solid rgba(255,255,255,.18);border-radius:0;background:#1b3856}
+.updates-icon{background:#d7c39a;color:#142b45;border-radius:0}
+.results-section{background:#f7f8f9}
+.results-portal{border-radius:0;box-shadow:0 12px 34px rgba(18,38,58,.06)}
+.results-demo-note{border-left-color:#a88b59}
+.trust-section{background:#0d1d30}
+.trust-list>div{border-color:rgba(255,255,255,.18)}
+.contact-section{background:#f2f3f4}
+.contact-details a{border-bottom-color:#d7dde2}
+.contact-details a:hover{border-color:#9b7844}
+.site-footer{background:#0d1d30}
+.footer-contact{border-color:#34465a}
+.footer-bottom{border-color:#34465a}
+.brand-mark{background:#fff;border:1px solid #e3e6e9}
+@media(max-width:760px){
+ .hero-grid{display:flex;flex-direction:column;gap:0;min-height:0}
+ .hero-copy{padding:54px 0 10px}
+ .hero-photo{height:270px;margin:25px 0 22px;border-width:5px}
+ .hero-photo figcaption{font-size:7px;padding:13px 11px;flex-wrap:wrap}
+ .section-pad{padding:72px 0}
+ .campus-photo{height:300px}
+}
+@media(max-width:420px){
+ .hero-photo{height:235px}
+ .hero-photo figcaption{font-size:6px}
+}
