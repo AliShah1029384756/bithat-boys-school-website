@@ -1,33 +1,52 @@
-# School information requiring confirmation
+# School information and assets requiring confirmation
 
-This file prevents assumptions from becoming public-facing facts.
+This checklist separates work that can be completed independently from information that must come from the school. Do not publish assumptions as institutional facts.
 
-## Required from the school
-- [ ] Confirm the exact official school name and approved English spelling.
-- [x] Original emblem received from the user; the current header uses a neutral lettermark until the original image can be added as a binary asset.
-- [ ] Select and approve specific campus photographs for this website; the Trust’s official school profile contains campus imagery, but each image should be checked and captioned before use.
-- [ ] Confirm current classes/grades offered and whether higher-secondary classes are active.
-- [ ] Confirm current admissions process, dates and eligibility.
-- [ ] Confirm school-specific phone/WhatsApp number, email and office hours.
-- [ ] Confirm current principal/head's name only if the school wants it published.
-- [ ] Confirm whether hostel information belongs on this website and the current eligibility rules.
-- [ ] Provide approved notices, calendar and event information.
-- [ ] Approve any results/gazette records before public release.
+## Needed from the school
 
-## Results publishing checklist
-- [ ] School confirms the academic year, class, board and examination type.
-- [ ] School approves the exact records for public access.
-- [ ] Remove private identifiers and personal data not intended for public release.
-- [ ] Test roll-number lookup and downloadable gazette files.
-- [ ] Keep results disabled until the above checks are complete.
+### Priority 1 — identity and photography
+- [ ] Confirm the exact approved English school name and typography/spelling of “Bi’that”.
+- [ ] Approve the current emblem/logo for use on this independent website.
+- [ ] Share 3–6 high-resolution, recent photographs: campus exterior, classrooms, science/computer labs, library or learning spaces, and school activities.
+- [ ] Confirm which photographs may be published publicly and provide preferred captions.
 
-## Known verified context
-- The Trust website lists Bi’that Boys Higher Secondary School among its Rajoa Sadat institutions.
-- BISE Faisalabad's affiliated-institutes listing categorizes institute code 104007 as PRIVATE.
-- The Trust's published contact details include +92 302 2547214 and bithat@gmail.com. Confirm whether these are suitable for school-specific enquiries.
+### Priority 2 — academic and admissions information
+- [ ] Confirm currently active classes/grades and the academic streams offered.
+- [ ] Confirm the current admissions process, eligibility, required documents and application contact.
+- [ ] Confirm school timings, academic calendar and office hours.
+- [ ] Confirm the current facilities available on the Boys campus (not only facilities listed at Trust level).
 
-## Do not publish without confirmation
+### Priority 3 — institutional profile
+- [ ] Provide or approve a short school history and official mission/vision statement.
+- [ ] Confirm the current principal/head's name and designation if it should be public.
+- [ ] Confirm any policies or documents suitable for public download.
+- [ ] Provide approved notices, event information and school calendar updates.
+
+### Priority 4 — results
+- [ ] Confirm whether an official results portal or public gazette is authorized.
+- [ ] Approve the academic year, exam labels, class lists and exact records for public release.
+- [ ] Confirm privacy rules and remove any student data not approved for public display.
+- [ ] Replace fictional preview records only after clear school approval.
+
+## Details already supplied for this website
+
+- School phone / WhatsApp: +92 318 7408699.
+- School email: bithat.info@gmail.com.
+- Official Facebook page: https://www.facebook.com/Bithat.school/.
+- Location: Rajoa Sadat, Chiniot, Pakistan.
+- The school is presented separately from other Al-Bi’that Trust institutions.
+
+## Work completed independently
+
+- Responsive institutional visual refresh and navigation styling.
+- Replaced decorative school illustrations with photographs already published on the Trust's official Boys School profile. School approval and preferred captions are still requested.
+- Retained existing school contact links and Trust references.
+- Kept the results preview visibly marked as fictional/demo data.
+- Preserved static GitHub Pages hosting without paid services or a backend.
+
+## Never publish without confirmation
+
 - Student/teacher counts, pass percentages, rankings or awards.
 - Fee structure, timings, admissions deadlines or hostel eligibility.
 - Staff names or personal contact details.
-- Individual results or student lists.
+- Individual results, student lists or identifiable student photographs without permission.
