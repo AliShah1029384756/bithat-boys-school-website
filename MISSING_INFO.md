@@ -4,8 +4,8 @@ This file prevents assumptions from becoming public-facing facts.
 
 ## Required from the school
 - [ ] Confirm the exact official school name and approved English spelling.
-- [ ] Provide the original school emblem/logo file (transparent PNG or SVG preferred).
-- [ ] Approve original campus photographs and identify what each photo shows.
+- [x] Original emblem received from the user; the current header uses a neutral lettermark until the original image can be added as a binary asset.
+- [ ] Select and approve specific campus photographs for this website; the Trust’s official school profile contains campus imagery, but each image should be checked and captioned before use.
 - [ ] Confirm current classes/grades offered and whether higher-secondary classes are active.
 - [ ] Confirm current admissions process, dates and eligibility.
 - [ ] Confirm school-specific phone/WhatsApp number, email and office hours.
