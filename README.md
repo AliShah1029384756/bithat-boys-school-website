@@ -1,49 +1,46 @@
 # Bi’that Boys Higher Secondary School
 
-An English-only, mobile-first information website for Bi’that Boys Higher Secondary School, Rajoa Sadat, Chiniot.
+An English-language, mobile-first institutional information website for Bi’that Boys Higher Secondary School, Rajoa Sadat, Chiniot.
 
 ## Project principles
 
-- This is a new, independent website. The previous school website and repository are not modified.
-- Main focus: Bi’that Boys Higher Secondary School.
-- Other Al-Bi’that Trust institutions are shown in a separate section.
-- Static hosting on GitHub Pages; no paid APIs, subscriptions, backend or database hosting.
-- Publish only information that can be verified and approved by the school.
-- Do not publish private student data. Public results must be explicitly approved for publication.
+- This is an independent website; the previous school website and repository are not modified.
+- The Boys campus is the primary institution presented here.
+- Other Al-Bi’that Trust institutions are identified separately.
+- Static GitHub Pages hosting; no paid APIs, subscriptions, backend or database hosting.
+- Publish only verified information approved for public use by the school.
+- Do not publish private student data. Official results require explicit school approval.
 
-## Structure
+## Current website
 
-- `index.html` — single-page school website
-- `assets/css/style.css` — responsive visual system
-- `assets/js/main.js` — accessible mobile navigation and small utilities
-- `assets/images/` — school identity assets
-- `data/notices.json` — verified public notices (currently empty)
-- `data/results.json` — results data source (disabled and empty)
-- `.github/workflows/pages.yml` — GitHub Pages deployment
+- index.html — institutional homepage and school information
+- assets/css/style.css — responsive visual system
+- assets/js/main.js — mobile navigation and sample result lookup
+- assets/images/ — school identity assets
+- data/notices.json — public notices source (currently empty)
+- data/results.json — fictional sample records for interface preview only; not official results
+- .github/workflows/pages.yml — GitHub Pages deployment
 
 ## Deployment
 
-1. In the repository, open **Settings → Pages**.
-2. Under **Build and deployment**, select **GitHub Actions** as the source.
-3. Pushes to `main` will trigger the Pages workflow.
-4. The first deployment may require enabling Pages in repository settings.
+The site is configured for GitHub Actions deployment. Pushes to main trigger the Pages workflow.
 
-Expected URL after Pages is enabled:
-`https://alishah1029384756.github.io/bithat-boys-school-website/`
+Live website: https://alishah1029384756.github.io/bithat-boys-school-website/
 
-## Content verification
+## Content safeguards
 
-The website currently avoids publishing unverified admissions dates, fees, class availability, school timings, hostel eligibility, staff names, enrolment figures and result records.
+Admissions dates, fees, current class availability, school timings, hostel eligibility, staff names, enrolment figures and official student results must not be presented as facts until confirmed by the school.
 
-The contact information shown is the Trust's published contact channel and should be confirmed for school-specific enquiries.
+The school contact details currently displayed are:
+- Phone / WhatsApp: +92 318 7408699
+- Email: bithat.info@gmail.com
+- Facebook: https://www.facebook.com/Bithat.school/
 
 ## Official references
 
-- [Al-Bi’that Trust](https://albithattrust.org/)
-- [Trust history](https://albithattrust.org/about-us/)
-- [School Facebook page](https://www.facebook.com/Bithat.school/)
-- [BISE Faisalabad affiliated institutes](https://bisefsd.edu.pk/AffiliatedInstitutes.aspx)
+- https://albithattrust.org/
+- https://albithattrust.org/bithat-boys-high-school/
+- https://www.facebook.com/Bithat.school/
+- https://bisefsd.edu.pk/AffiliatedInstitutes.aspx
 
-## Next content items
-
-See [MISSING_INFO.md](MISSING_INFO.md) for items requiring school confirmation and identity assets.
+See MISSING_INFO.md for the remaining school-approved content and photography needed to complete the institutional profile.
