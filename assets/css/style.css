@@ -135,3 +135,15 @@ body.lightbox-open{overflow:hidden}
 .notice-board{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media(max-width:900px){.notice-board{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){.notice-board{grid-template-columns:1fr}.principal-inner blockquote{font-size:15px;padding:20px}.principal-inner h2{font-size:40px}}
+
+/* Official Facebook page browser — public content with Facebook-controlled sign-in */
+.facebook-gallery-browser{margin-top:58px;padding-top:42px;border-top:1px solid #dce1e5}
+.facebook-gallery-intro{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;margin-bottom:24px}
+.facebook-gallery-intro h3{font:800 clamp(27px,3.2vw,39px)/1.12 var(--display);letter-spacing:-.04em;color:#142b45;margin:8px 0 10px}
+.facebook-gallery-intro h3 em{font:italic 400 1em Georgia,serif;color:#9b7844}
+.facebook-gallery-intro>div>p:last-child{max-width:590px;margin:0;color:#667482;font-size:12px;line-height:1.8}
+.facebook-open-link{flex:0 0 auto;white-space:nowrap}
+.facebook-embed-shell{display:flex;justify-content:center;align-items:flex-start;min-height:300px;max-width:560px;margin:0 auto;padding:16px;background:#fff;border:1px solid #dce1e5;box-shadow:0 12px 34px rgba(18,38,58,.06)}
+.facebook-embed-shell iframe{display:block;width:100%;max-width:500px;min-height:650px;background:#fff}
+.facebook-gallery-note{max-width:560px;margin:13px auto 0;color:#788592;font-size:10px;line-height:1.7;text-align:center}
+@media(max-width:650px){.facebook-gallery-browser{margin-top:38px;padding-top:30px}.facebook-gallery-intro{align-items:flex-start;flex-direction:column;gap:16px}.facebook-open-link{width:100%;justify-content:center}.facebook-embed-shell{padding:8px;min-height:240px}.facebook-embed-shell iframe{min-height:620px}}
