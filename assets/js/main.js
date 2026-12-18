@@ -22,41 +22,6 @@
   const year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();
 
-  // Demo-only portal: every record is fictional, never an official student record.
-  const resultForm = document.getElementById('result-search');
-  const resultRows = document.getElementById('result-rows');
-  const resultCount = document.getElementById('record-count');
-  if (resultForm && resultRows) {
-    let sampleRecords = [];
-    const renderResults = records => {
-      resultRows.innerHTML = '';
-      if (!records.length) {
-        resultRows.innerHTML = '<tr><td class="result-empty" colspan="6">No matching demo record found. Try another name, roll number or class.</td></tr>';
-      } else {
-        records.forEach(record => {
-          const tr = document.createElement('tr');
-          [record.rollNo,record.name,record.className,record.exam,record.marks+' / '+record.total,record.grade].forEach((value,index) => {
-            const td = document.createElement('td');
-            if(index===5){const chip=document.createElement('span');chip.className='grade-chip';chip.textContent=value;td.appendChild(chip);}
-            else td.textContent=value;
-            tr.appendChild(td);
-          });
-          resultRows.appendChild(tr);
-        });
-      }
-      if(resultCount) resultCount.textContent=records.length+' SAMPLE RECORD'+(records.length===1?'':'S');
-    };
-    fetch('data/results.json').then(response=>{if(!response.ok)throw new Error('Unavailable');return response.json();})
-      .then(data=>{sampleRecords=Array.isArray(data.records)?data.records:[];renderResults(sampleRecords);})
-      .catch(()=>{resultRows.innerHTML='<tr><td class="result-empty" colspan="6">Demo records could not be loaded right now.</td></tr>';if(resultCount)resultCount.textContent='PREVIEW UNAVAILABLE';});
-    resultForm.addEventListener('submit',event=>{
-      event.preventDefault();
-      const query=(document.getElementById('result-query').value||'').trim().toLowerCase();
-      const className=document.getElementById('result-class').value;
-      renderResults(sampleRecords.filter(record=>(!query||record.name.toLowerCase().includes(query)||record.rollNo.toLowerCase().includes(query))&&(!className||record.className===className)));
-    });
-  }
-
   // Accessible school photo lightbox.
   const galleryButtons = [...document.querySelectorAll('.gallery-image-button')];
   const lightbox = document.getElementById('gallery-lightbox');
