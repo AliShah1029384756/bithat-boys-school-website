@@ -16,6 +16,7 @@
       if (event.key === 'Escape') {
         nav.classList.remove('open');
         toggle.setAttribute('aria-expanded', 'false');
+        toggle.setAttribute('aria-label', 'Open navigation');
       }
     });
   }
@@ -29,6 +30,7 @@
     const image = lightbox.querySelector('.gallery-lightbox-image');
     const caption = lightbox.querySelector('.gallery-lightbox-caption');
     let current = 0;
+    let returnFocus = null;
     const show = index => {
       current = (index + galleryButtons.length) % galleryButtons.length;
       const thumb = galleryButtons[current].querySelector('img');
@@ -36,8 +38,8 @@
       image.alt = thumb.alt;
       caption.textContent = 'SCHOOL COLLECTION  ·  ' + String(current + 1).padStart(2,'0') + ' / ' + String(galleryButtons.length).padStart(2,'0');
     };
-    const close = () => { lightbox.classList.remove('open'); lightbox.setAttribute('aria-hidden','true'); document.body.classList.remove('lightbox-open'); };
-    galleryButtons.forEach((button,index)=>button.addEventListener('click',()=>{show(index);lightbox.classList.add('open');lightbox.setAttribute('aria-hidden','false');document.body.classList.add('lightbox-open');lightbox.querySelector('.gallery-lightbox-close').focus();}));
+    const close = () => { lightbox.classList.remove('open'); lightbox.setAttribute('aria-hidden','true'); document.body.classList.remove('lightbox-open'); if (returnFocus) returnFocus.focus(); };
+    galleryButtons.forEach((button,index)=>button.addEventListener('click',()=>{returnFocus=button;show(index);lightbox.classList.add('open');lightbox.setAttribute('aria-hidden','false');document.body.classList.add('lightbox-open');lightbox.querySelector('.gallery-lightbox-close').focus();}));
     lightbox.querySelector('.gallery-lightbox-close').addEventListener('click',close);
     lightbox.querySelector('.gallery-lightbox-prev').addEventListener('click',()=>show(current-1));
     lightbox.querySelector('.gallery-lightbox-next').addEventListener('click',()=>show(current+1));
