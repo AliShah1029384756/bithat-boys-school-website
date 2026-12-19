@@ -33,7 +33,7 @@ Admissions dates, fees, current class availability, school timings, hostel eligi
 
 The school contact details currently displayed are:
 - Phone / WhatsApp: +92 318 7408699
-- Email: bithat.info@gmail.com
+- Email: info.bithatschool@gmail.com
 - Facebook: https://www.facebook.com/Bithat.school/
 
 ## Official references
