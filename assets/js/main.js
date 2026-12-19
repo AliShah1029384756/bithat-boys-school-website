@@ -44,7 +44,7 @@
     lightbox.querySelector('.gallery-lightbox-prev').addEventListener('click',()=>show(current-1));
     lightbox.querySelector('.gallery-lightbox-next').addEventListener('click',()=>show(current+1));
     lightbox.addEventListener('click',event=>{if(event.target===lightbox)close();});
-    document.addEventListener('keydown',event=>{if(!lightbox.classList.contains('open'))return;if(event.key==='Escape')close();if(event.key==='ArrowLeft')show(current-1);if(event.key==='ArrowRight')show(current+1);});
+    document.addEventListener('keydown',event=>{if(!lightbox.classList.contains('open'))return;if(event.key==='Escape'){close();return;}if(event.key==='ArrowLeft'){show(current-1);return;}if(event.key==='ArrowRight'){show(current+1);return;}if(event.key==='Tab'){const focusable=[...lightbox.querySelectorAll('button:not([disabled])')];const first=focusable[0];const last=focusable[focusable.length-1];if(event.shiftKey&&document.activeElement===first){event.preventDefault();last.focus();}else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first.focus();}}});
   }
 
 })();
