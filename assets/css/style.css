@@ -475,3 +475,23 @@ body.lightbox-open{overflow:hidden}
  .notice-scholarship{grid-column:auto}
  .commitment-copy{font-size:14px}
 }
+
+
+/* Parent-first contact actions: persistent on small screens, unobtrusive on desktop */
+.mobile-contact-bar{display:none}
+.admissions-cta-group{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.admissions-fee-link{font-size:11px;font-weight:700;color:var(--forest);text-decoration:underline;text-underline-offset:4px}
+@media(max-width:760px){
+  body{padding-bottom:68px}
+  .mobile-contact-bar{position:fixed;z-index:1000;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(3,1fr);min-height:62px;padding:6px max(10px,env(safe-area-inset-left)) calc(6px + env(safe-area-inset-bottom));background:#102f2a;border-top:1px solid rgba(255,255,255,.16);box-shadow:0 -8px 24px rgba(8,28,23,.18)}
+  .mobile-contact-bar a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;color:#f4f5ed;font-size:10px;font-weight:700;letter-spacing:.02em;text-decoration:none}
+  .mobile-contact-bar a span{font-size:19px;line-height:1;color:#d5e5a6}
+  .mobile-contact-bar a:focus-visible{outline:3px solid #d5e5a6;outline-offset:-3px;border-radius:4px}
+  .mobile-contact-bar a:nth-child(2){background:#d5e5a6;color:#123b35;border-radius:3px}
+  .mobile-contact-bar a:nth-child(2) span{color:#123b35}
+  .admissions-cta-group{gap:14px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto!important}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
