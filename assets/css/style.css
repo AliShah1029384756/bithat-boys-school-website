@@ -412,3 +412,18 @@ body.lightbox-open{overflow:hidden}
  .trust-page .trust-page-meta{letter-spacing:.1em}
  .trust-page .network-other-grid{grid-template-columns:1fr}
 }
+
+
+/* Tablet navigation: keep both school and Trust headers clear before mobile width */
+@media(max-width:1050px){
+ .site-header .nav-wrap{position:relative}
+ .site-header .menu-toggle{display:flex;width:42px;height:42px;border:1px solid var(--line);border-radius:3px;background:transparent;flex-direction:column;justify-content:center;gap:6px;align-items:center;cursor:pointer}
+ .site-header .menu-toggle span{height:1px;width:21px;background:var(--forest)}
+ .site-header .primary-nav{display:none;position:absolute;left:0;right:0;top:82px;background:var(--paper);padding:12px 22px 22px;box-shadow:0 18px 25px rgba(24,61,50,.12);flex-direction:column;align-items:stretch;gap:0;max-height:calc(100vh - 100px);overflow-y:auto}
+ .site-header .primary-nav.open{display:flex}
+ .site-header .primary-nav>a{padding:13px 4px;border-bottom:1px solid var(--line)}
+ .site-header .primary-nav .nav-contact{margin-top:12px;text-align:center;border:0}
+}
+@media(max-width:650px){
+ .site-header .primary-nav{top:70px}
+}
