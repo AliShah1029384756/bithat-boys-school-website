@@ -40,6 +40,9 @@ This checklist separates work that can be completed independently from informati
 
 - Responsive institutional visual refresh and navigation styling.
 - Replaced decorative school illustrations with photographs already published on the Trust's official Boys School profile. School approval and preferred captions are still requested.
+- Removed unapproved principal attribution and replaced it with a general school commitment statement.
+- Replaced exact seasonal timings with a prompt to confirm the current schedule.
+- Attributed academic facilities, activities, scholarships and hostel details to the school/Trust profile pending direct confirmation.
 - Retained existing school contact links and Trust references.
 - Kept the results preview visibly marked as fictional/demo data.
 - Preserved static GitHub Pages hosting without paid services or a backend.
