@@ -1,76 +1,68 @@
-# School information and assets requiring confirmation
+# Bi’that Boys School website — information checklist
 
-This checklist separates work that can be completed independently from information that must come from the school. Do not publish assumptions as institutional facts.
+This file separates confirmed information from details that still require the school or Trust. Do not publish assumptions as institutional facts.
 
-## Needed from the school
+## Confirmed information already reflected on the website
 
-### Priority 1 — identity and photography
-- [ ] Confirm the exact approved English school name and typography/spelling of “Bi’that”.
-- [ ] Approve the current emblem/logo for use on this independent website.
-- [ ] Share 3–6 high-resolution, recent photographs: campus exterior, classrooms, science/computer labs, library or learning spaces, and school activities.
-- [ ] Confirm which photographs may be published publicly and provide preferred captions.
+- **School:** Bi’that Boys Higher Secondary School, Rajoa Sadat, Tehsil & District Chiniot, Punjab, Pakistan.
+- **School phone / WhatsApp:** +92 318 7408699.
+- **School email:** bithat.info@gmail.com.
+- **Official school Facebook:** https://www.facebook.com/Bithat.school/.
+- **Boys Campus map pin:** 31.6345047, 72.9705173 (Plus Code JXMC+R6).
+- **Boys Campus admissions:** Class 2–12.
+- **Admissions pattern:** regular admissions around the start of a new academic session; families may contact the school throughout the year to ask about availability.
+- **Winter timings:** 8:00 AM–2:15 PM. Summer timings have not been supplied.
+- **Boys Hostel:** students from Class 5 onward; limited seats. Current availability and arrangements must be confirmed with the school.
+- **Kids Campus:** a separate junior campus; the Trust profile describes nursery to Class 2 and says it serves young boys and girls.
+- **Rajoa Sadat network:** Boys Campus, Girls Higher Secondary School (Kids Campus), and Girls Higher Secondary School (Fatima Campus) are presented together as the local campus network. The Boys Hostel is a separate facility, not a campus.
+- **Scholarship notice on the homepage:** 100% free Matric scholarship programme; test on Sunday, 10 January 2027 at 10:00 AM; complete Class 8 syllabus; venue Bi’that Boys Higher Secondary School, Rajoa Sadat; selected students’ result on 11 January 2027. These details were transcribed from the poster supplied for the website.
+- **Official sources:** https://albithattrust.org/ and https://albithattrust.org/buthat-girls-high-school/.
 
-### Priority 2 — academic and admissions information
-- [ ] Confirm currently active classes/grades and the academic streams offered.
-- [ ] Confirm the current admissions process, eligibility, required documents and application contact.
-- [ ] Confirm school timings, academic calendar and office hours.
-- [ ] Confirm the current facilities available on the Boys campus (not only facilities listed at Trust level).
+## Details still needed from the school
 
-### Priority 3 — institutional profile
-- [ ] Provide or approve a short school history and official mission/vision statement.
-- [ ] Confirm the current principal/head's name and designation if it should be public.
-- [ ] Confirm any policies or documents suitable for public download.
-- [ ] Provide approved notices, event information and school calendar updates.
+Please send only the information that is available and approved for public display. Partial answers are useful.
 
-### Priority 4 — results
-- [ ] Confirm whether an official results portal or public gazette is authorized.
-- [ ] Approve the academic year, exam labels, class lists and exact records for public release.
-- [ ] Confirm privacy rules and remove any student data not approved for public display.
-- [ ] Replace fictional preview records only after clear school approval.
+### Priority 1 — admissions and parent information
+- [ ] Current class-wise admission procedure and eligibility.
+- [ ] Exact documents required for each entry class.
+- [ ] Current fee structure, admission charges and any other dues (or an approved statement that fees are shared only by the office).
+- [ ] Summer timings and school office hours.
+- [ ] Current academic calendar, holidays and next admission dates.
 
-## Details already supplied for this website
+### Priority 2 — academics and facilities
+- [ ] Active classes and subject groups/streams currently offered (especially for Classes 9–12).
+- [ ] Facilities currently available at the Boys Campus: labs, library, computer facilities, sports and other learning spaces.
+- [ ] Current hostel arrangements, facilities, contact person and availability (if the school wants these details published).
 
-- School phone / WhatsApp: +92 318 7408699.
-- Email currently displayed on the website: info.bithatschool@gmail.com (confirm the official address with the school).
-- Official Facebook page: https://www.facebook.com/Bithat.school/.
-- Location: Rajoa Sadat, Chiniot, Pakistan.
-- The school is presented separately from other Al-Bi’that Trust institutions.
+### Priority 3 — school profile and updates
+- [ ] Approved short school history and official mission/vision wording, if different from the existing general introduction.
+- [ ] Current principal/head's name and designation, plus permission to publish it.
+- [ ] Recent verified board results, awards, competitions or achievements, with academic year and permission to publish.
+- [ ] Upcoming events, notices and official dates.
+- [ ] Approved recent campus/activity photographs and captions, if the Trust's existing public photos should be replaced or supplemented.
+
+### Priority 4 — official ownership and discoverability
+- [ ] Confirmation that the school/Trust authorizes this independent website to publish its name, emblem, public contact details and official-source photographs.
+- [ ] Exact registered institutional name and official postal/street address, only if legal identity details are to be published.
+- [ ] School/Trust account access and authorization are needed for Google Search Console, Google Business Profile or a custom domain. These cannot be completed from the website repository alone.
 
 ## Work completed independently
 
-- Responsive institutional visual refresh and navigation styling.
-- Replaced decorative school illustrations with photographs already published on the Trust's official Boys School profile. School approval and preferred captions are still requested.
-- Removed unapproved principal attribution and replaced it with a general school commitment statement.
-- Replaced exact seasonal timings with a prompt to confirm the current schedule.
-- Attributed academic facilities, activities, scholarships and hostel details to the school/Trust profile pending direct confirmation.
-- Retained existing school contact links and Trust references.
-- Kept the results preview visibly marked as fictional/demo data.
-- Preserved static GitHub Pages hosting without paid services or a backend.
+- [x] Responsive school website with navy/green institutional styling and mobile navigation.
+- [x] School contact details, map directions, contextual WhatsApp enquiries and a mobile Call / WhatsApp / Directions bar.
+- [x] Admissions information for Classes 2–12 and the separate Kids Campus explanation.
+- [x] Winter timings and Boys Hostel eligibility/limited-seat wording restored from previously supplied information.
+- [x] Trust directory separated from the main Boys Campus website; the hostel remains separate from campus listings.
+- [x] Genuine Boys Campus photographs sourced from the public Al-Bi’that Trust Boys School profile.
+- [x] Genuine Fatima Campus photograph sourced from the public Al-Bi’that Trust Girls School profile; no generated or unrelated school imagery.
+- [x] SEO metadata, social sharing metadata, canonical URLs, sitemap, robots rules and structured data.
+- [x] Accessibility improvements, reduced-motion support, image loading hints, branded 404 page and mobile safe-area spacing.
+- [x] Empty/unverified results content removed from public navigation until approved information is available.
+- [x] Fee details are requested through WhatsApp rather than invented or published without confirmation.
 
-## Never publish without confirmation
+## Publishing rules
 
-- Student/teacher counts, pass percentages, rankings or awards.
-- Fee structure, timings, admissions deadlines or hostel eligibility.
-- Staff names or personal contact details.
-- Individual results, student lists or identifiable student photographs without permission.
-
-
-## Independent website improvements completed
-- [x] Added a mobile-first persistent Call / WhatsApp / Directions bar.
-- [x] Added contextual, pre-filled Roman Urdu WhatsApp inquiry messages, including a fee-structure request (without publishing unverified fees).
-- [x] Added school map coordinates to the School structured data using the existing published map pin.
-- [x] Removed the empty results navigation/placeholder from the public homepage until approved achievements or results are available; the disabled results data file remains reserved.
-- [x] Added full social preview metadata and WebPage/Organization structured data to the Trust directory page.
-- [x] Added image dimensions/decoding hints where verified dimensions are available and retained lazy loading for below-the-fold images.
-- [x] Added reduced-motion support and mobile contact-bar safe-area spacing.
-- [ ] 
-- [ ] Confirm the official registered institutional name and street/postal address before publishing legal identity claims.
-- [ ] Domain purchase, Google Search Console and Google Business Profile require the school's/owner's account and authorization.
-
-
-## Corrections from previously user-confirmed details
-- [x] School email is **bithat.info@gmail.com** (user corrected the earlier Trust email and the assistant's mistaken info.bithatschool@gmail.com address). Homepage contact links and School JSON-LD now use the correct school email.
-- [x] Boys Campus winter timings were previously confirmed by the user as **8:00 AM–2:15 PM**. Restored this information; summer timings remain unconfirmed.
-- [x] Boys Hostel is for students from **Class 5 onward**, with **limited seats**; the public copy now reflects this while asking families to check current availability.
-- [x] Boys Campus admissions are **Class 2–12**; regular admissions around the new academic session, with inquiries open throughout the year. This previously supplied information remains on the page.
-- [x] Campus location: **Rajoa Sadat, Tehsil & District Chiniot, Punjab, Pakistan**; published pin 31.6345047, 72.9705173 (Plus Code JXMC+R6).
+- Never invent fees, timings, admission deadlines, staff names, student/teacher counts, pass percentages, rankings, awards or testimonials.
+- Do not publish student names, individual results or identifiable student photographs without school approval.
+- Keep Trust contact details separate from the Boys School's contact details.
+- Keep the Boys Hostel separate from the three Rajoa Sadat school campuses.
