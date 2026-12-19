@@ -456,3 +456,22 @@ body.lightbox-open{overflow:hidden}
 .trust-page .network-placeholder-art strong{font:italic 700 76px/1 Georgia,serif;color:#fff}
 .trust-page .network-campus-placeholder:after{content:none}
 .trust-page .network-campus-placeholder>span{position:absolute;z-index:1;bottom:13px;left:14px;color:#fff;font-size:7px;font-weight:700;letter-spacing:.12em}
+
+/* Final polish: balanced notice board, equal campus cards and truthful content */
+.network-campus{display:flex;flex-direction:column}
+.network-campus-body{display:flex;flex:1;flex-direction:column}
+.network-campus-body>a{align-self:flex-start;margin-top:auto;padding-top:12px}
+.trust-page .network-campus-placeholder{position:relative;display:grid;place-items:center;background:linear-gradient(135deg,#1b5145,#0b2d28)}
+.trust-page .network-placeholder-art{height:100%;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;color:#d5e5a6;background:radial-gradient(circle at 50% 35%,rgba(213,229,166,.13),transparent 48%)}
+.trust-page .network-placeholder-art span,.trust-page .network-placeholder-art small{font-size:8px;letter-spacing:.2em;font-weight:700}
+.trust-page .network-placeholder-art strong{font:italic 700 76px/1 Georgia,serif;color:#fff}
+.trust-page .network-campus-placeholder:after{content:none}
+.trust-page .network-campus-placeholder>span{position:absolute;z-index:1;bottom:13px;left:14px;color:#fff;font-size:7px;font-weight:700;letter-spacing:.12em}
+.notice-scholarship{grid-column:1/-1}
+.commitment-copy{max-width:760px;margin:0;color:#42566a;font-size:15px;line-height:1.9}
+@media(max-width:760px){
+ .network-campus-body{padding:20px}
+ .network-campus-photo{height:210px}
+ .notice-scholarship{grid-column:auto}
+ .commitment-copy{font-size:14px}
+}
