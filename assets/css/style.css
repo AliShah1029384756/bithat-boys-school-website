@@ -262,3 +262,42 @@ body.lightbox-open{overflow:hidden}
  .journey-year strong{font-size:19px}
  .journey-content{padding-left:14px}
 }
+
+
+/* Dedicated Al-Bi'that Trust information page */
+.trust-page-hero{background:#142b45;color:#fff;padding:86px 0 0;position:relative;overflow:hidden}
+.trust-page-hero:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 82% 12%,rgba(215,195,154,.14),transparent 42%);pointer-events:none}
+.trust-page-hero-inner{position:relative;max-width:900px;padding-bottom:72px}
+.trust-page-hero h1{font:800 clamp(42px,6vw,76px)/1.04 Arial,sans-serif;letter-spacing:-.055em;margin:20px 0;color:#fff}
+.trust-page-hero h1 em{font:italic 400 1em Georgia,serif;color:#d7c39a}
+.trust-page-hero-inner>p:not(.eyebrow){max-width:660px;color:#c3cfda;font-size:13px;line-height:1.95;margin:0}
+.trust-page-actions{display:flex;align-items:center;gap:25px;flex-wrap:wrap;margin-top:30px}
+.trust-page-text-link{color:#e2cda4;font-size:11px;font-weight:700}
+.trust-page-meta{position:relative;display:flex;gap:32px;flex-wrap:wrap;padding:17px 0;border-top:1px solid rgba(255,255,255,.18);color:#aebdca;font-size:8px;font-weight:700;letter-spacing:.14em}
+.trust-page-intro{background:#fff}
+.trust-page-intro-grid{display:grid;grid-template-columns:1fr .85fr;gap:70px;align-items:start}
+.trust-page-intro h2{font:800 clamp(36px,4.3vw,55px)/1.08 Arial,sans-serif;letter-spacing:-.05em;color:#142b45;margin:0}
+.trust-page-intro h2 em{font:italic 400 1em Georgia,serif;color:#9b7844}
+.trust-page-intro-grid>div:last-child p{font-size:12px;line-height:1.9;color:#667482;margin:0 0 14px}
+.trust-page-contact{background:#142b45;color:#fff}
+.trust-page-contact-inner{display:grid;grid-template-columns:1fr .8fr;gap:70px;align-items:center}
+.trust-page-contact h2{font:800 clamp(36px,4.3vw,55px)/1.08 Arial,sans-serif;letter-spacing:-.05em;color:#fff;margin:10px 0 15px}
+.trust-page-contact h2 em{font:italic 400 1em Georgia,serif;color:#d7c39a}
+.trust-page-contact-inner>div:first-child>p:last-child{max-width:440px;color:#c0ccd6;font-size:12px;line-height:1.9}
+.trust-page-contact-links{display:flex;flex-direction:column;border-top:1px solid rgba(255,255,255,.2)}
+.trust-page-contact-links a,.trust-page-contact-links>span{padding:13px 0;border-bottom:1px solid rgba(255,255,255,.16);color:#dce5ec;font-size:11px;line-height:1.7}
+.trust-page-contact-links a{display:flex;justify-content:space-between;gap:15px}
+.trust-page-contact-links a span{color:#d7c39a}
+.trust-page .site-footer{margin-top:0}
+.trust-page .journey-section{scroll-margin-top:90px}
+.trust-page .trust-network-section{scroll-margin-top:90px}
+@media(max-width:760px){
+ .trust-page-hero{padding-top:62px}
+ .trust-page-hero-inner{padding-bottom:52px}
+ .trust-page-hero h1{font-size:43px}
+ .trust-page-meta{gap:13px 20px;font-size:7px}
+ .trust-page-intro-grid,.trust-page-contact-inner{grid-template-columns:1fr;gap:24px}
+ .trust-page-intro{padding:70px 0}
+ .trust-page-contact{padding:70px 0}
+ .trust-page-contact-inner{gap:16px}
+}
