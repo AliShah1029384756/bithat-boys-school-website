@@ -147,3 +147,14 @@ body.lightbox-open{overflow:hidden}
 .facebook-embed-shell iframe{display:block;width:100%;max-width:320px;height:520px;min-height:520px;background:#fff}
 .facebook-gallery-note{max-width:340px;margin:10px auto 0;color:#788592;font-size:10px;line-height:1.6;text-align:center}
 @media(max-width:650px){.facebook-gallery-browser{margin-top:28px;padding-top:22px}.facebook-gallery-intro{align-items:flex-start;flex-direction:column;gap:12px}.facebook-open-link{width:auto;justify-content:center}.facebook-embed-shell{max-width:340px;padding:6px}.facebook-embed-shell iframe{width:100%;max-width:320px;height:480px;min-height:480px}}
+
+
+/* Featured January 2027 scholarship notice */
+.notice-scholarship{grid-column:span 2;background:#213f5d!important;border-color:rgba(226,205,164,.55)!important}
+.notice-scholarship h3{font-size:19px!important;line-height:1.35}
+.notice-scholarship p{font-size:12px;line-height:1.85}
+.notice-scholarship p strong{color:#fff}
+.notice-contacts{display:flex;flex-direction:column;gap:8px;margin:4px 0 18px;padding-top:14px;border-top:1px solid rgba(255,255,255,.16)}
+.notice-contacts>strong{font-size:10px;letter-spacing:.08em;color:#e2cda4;text-transform:uppercase}
+.notice-contacts a{font-size:11px;color:#fff;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:650px){.notice-scholarship{grid-column:auto}}
