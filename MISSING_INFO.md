@@ -53,3 +53,16 @@ This checklist separates work that can be completed independently from informati
 - Fee structure, timings, admissions deadlines or hostel eligibility.
 - Staff names or personal contact details.
 - Individual results, student lists or identifiable student photographs without permission.
+
+
+## Independent website improvements completed
+- [x] Added a mobile-first persistent Call / WhatsApp / Directions bar.
+- [x] Added contextual, pre-filled Roman Urdu WhatsApp inquiry messages, including a fee-structure request (without publishing unverified fees).
+- [x] Added school map coordinates to the School structured data using the existing published map pin.
+- [x] Removed the empty results navigation/placeholder from the public homepage until approved achievements or results are available; the disabled results data file remains reserved.
+- [x] Added full social preview metadata and WebPage/Organization structured data to the Trust directory page.
+- [x] Added image dimensions/decoding hints where verified dimensions are available and retained lazy loading for below-the-fold images.
+- [x] Added reduced-motion support and mobile contact-bar safe-area spacing.
+- [ ] Confirm official email address before including it in structured data or marking it as verified.
+- [ ] Confirm the official registered institutional name and street/postal address before publishing legal identity claims.
+- [ ] Domain purchase, Google Search Console and Google Business Profile require the school's/owner's account and authorization.
