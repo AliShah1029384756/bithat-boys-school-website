@@ -215,3 +215,50 @@ body.lightbox-open{overflow:hidden}
  .network-hostel>a{line-height:1.7}
 }
 @media(max-width:390px){.network-other-grid{grid-template-columns:1fr}}
+
+
+/* Al-Bi'that Trust history — responsive milestone timeline */
+.journey-section{background:#f2f3f4}
+.journey-heading{display:grid;grid-template-columns:1fr .82fr;gap:70px;align-items:end;margin-bottom:56px}
+.journey-heading h2{font:800 clamp(38px,4.5vw,58px)/1.06 Arial,sans-serif;letter-spacing:-.05em;color:#142b45;margin:0}
+.journey-heading h2 em{font:italic 400 1em Georgia,serif;color:#9b7844}
+.journey-intro p{font-size:12px;line-height:1.9;color:#667482;margin:0 0 14px}
+.journey-intro .under-link{font-size:10px}
+.journey-timeline{position:relative;max-width:930px;margin:0 auto;padding:4px 0}
+.journey-timeline:before{content:"";position:absolute;left:118px;top:16px;bottom:22px;width:1px;background:#c9d0d6}
+.journey-milestone{position:relative;display:grid;grid-template-columns:118px 1fr;gap:35px;padding:0 0 32px}
+.journey-milestone:before{content:"";position:absolute;left:112px;top:9px;width:11px;height:11px;border:2px solid #9b7844;background:#f2f3f4;border-radius:50%;z-index:1}
+.journey-year{text-align:right;padding:0 0 0 0;color:#142b45}
+.journey-year strong{display:block;font:800 26px/1 Arial,sans-serif;letter-spacing:-.05em}
+.journey-year span{display:block;margin:0 0 5px;font-size:8px;letter-spacing:.13em;color:#9b7844;font-weight:700}
+.journey-content{position:relative;padding:0 0 24px 28px;border-bottom:1px solid #dce1e5}
+.journey-kicker{font-size:8px;letter-spacing:.15em;font-weight:700;color:#9b7844}
+.journey-content h3{font:700 18px/1.35 Arial,sans-serif;color:#142b45;margin:8px 0}
+.journey-content p{max-width:650px;font-size:11px;line-height:1.85;color:#667482;margin:0}
+.journey-origin .journey-year strong{font-size:30px;color:#9b7844}
+.journey-origin .journey-content{padding-top:1px}
+.journey-final{padding-bottom:0}
+.journey-final .journey-content{border-bottom:0}
+.journey-final:before{background:#9b7844;box-shadow:0 0 0 4px #e3e7e9}
+.journey-source{max-width:930px;margin:22px auto 0;padding-top:17px;border-top:1px solid #dce1e5;font-size:9px;line-height:1.7;color:#84909a}
+.journey-source a{color:#795d35;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:760px){
+ .journey-section{padding:72px 0}
+ .journey-heading{grid-template-columns:1fr;gap:18px;margin-bottom:38px}
+ .journey-timeline:before{left:65px}
+ .journey-milestone{grid-template-columns:65px 1fr;gap:19px;padding-bottom:27px}
+ .journey-milestone:before{left:59px;top:7px;width:10px;height:10px}
+ .journey-year strong{font-size:21px}
+ .journey-origin .journey-year strong{font-size:23px}
+ .journey-year span{font-size:7px}
+ .journey-content{padding:0 0 20px 17px}
+ .journey-content h3{font-size:15px}
+ .journey-content p{font-size:10px;line-height:1.8}
+}
+@media(max-width:360px){
+ .journey-timeline:before{left:56px}
+ .journey-milestone{grid-template-columns:56px 1fr;gap:16px}
+ .journey-milestone:before{left:50px}
+ .journey-year strong{font-size:19px}
+ .journey-content{padding-left:14px}
+}
