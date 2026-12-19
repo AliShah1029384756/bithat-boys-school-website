@@ -1,0 +1,26 @@
+{
+  "id": "/bithat-boys-school-website/",
+  "name": "Bi’that Boys Higher Secondary School",
+  "short_name": "Bi’that Boys",
+  "description": "Bi’that Boys Higher Secondary School, Rajoa Sadat, Chiniot.",
+  "lang": "en-PK",
+  "start_url": "/bithat-boys-school-website/",
+  "scope": "/bithat-boys-school-website/",
+  "display": "standalone",
+  "background_color": "#f4f3ef",
+  "theme_color": "#142b45",
+  "icons": [
+    {
+      "src": "assets/images/school-emblem.jpg",
+      "sizes": "128x128",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/images/school-emblem.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
