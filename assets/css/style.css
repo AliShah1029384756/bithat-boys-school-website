@@ -448,3 +448,11 @@ body.lightbox-open{overflow:hidden}
  .schools-page-links{gap:14px}
  .schools-page .trust-network-section{padding-top:48px}
 }
+
+/* Unified Rajoa campus cards: consistent image frame and shared network styling */
+.trust-page .network-campus-placeholder{display:grid;place-items:center;background:linear-gradient(135deg,#1b5145,#0b2d28)}
+.trust-page .network-placeholder-art{height:100%;width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;color:#d5e5a6;background:radial-gradient(circle at 50% 35%,rgba(213,229,166,.13),transparent 48%)}
+.trust-page .network-placeholder-art span,.trust-page .network-placeholder-art small{font-size:8px;letter-spacing:.2em;font-weight:700}
+.trust-page .network-placeholder-art strong{font:italic 700 76px/1 Georgia,serif;color:#fff}
+.trust-page .network-campus-placeholder:after{content:none}
+.trust-page .network-campus-placeholder>span{position:absolute;z-index:1;bottom:13px;left:14px;color:#fff;font-size:7px;font-weight:700;letter-spacing:.12em}
