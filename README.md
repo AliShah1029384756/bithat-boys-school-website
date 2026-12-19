@@ -15,10 +15,10 @@ An English-language, mobile-first institutional information website for Bi’tha
 
 - index.html — institutional homepage and school information
 - assets/css/style.css — responsive visual system
-- assets/js/main.js — mobile navigation and sample result lookup
+- assets/js/main.js — mobile navigation and accessible school photo lightbox
 - assets/images/ — school identity assets
-- data/notices.json — public notices source (currently empty)
-- data/results.json — fictional sample records for interface preview only; not official results
+- data/notices.json — reserved for a future structured notices workflow; current notices are maintained in index.html
+- data/results.json — empty, disabled results data pending school approval; no student records are published
 - .github/workflows/pages.yml — GitHub Pages deployment
 
 ## Deployment
