@@ -31,7 +31,7 @@ This checklist separates work that can be completed independently from informati
 ## Details already supplied for this website
 
 - School phone / WhatsApp: +92 318 7408699.
-- School email: bithat.info@gmail.com.
+- Email currently displayed on the website: info.bithatschool@gmail.com (confirm the official address with the school).
 - Official Facebook page: https://www.facebook.com/Bithat.school/.
 - Location: Rajoa Sadat, Chiniot, Pakistan.
 - The school is presented separately from other Al-Bi’that Trust institutions.
