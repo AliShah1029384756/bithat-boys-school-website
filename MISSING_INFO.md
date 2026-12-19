@@ -63,6 +63,14 @@ This checklist separates work that can be completed independently from informati
 - [x] Added full social preview metadata and WebPage/Organization structured data to the Trust directory page.
 - [x] Added image dimensions/decoding hints where verified dimensions are available and retained lazy loading for below-the-fold images.
 - [x] Added reduced-motion support and mobile contact-bar safe-area spacing.
-- [ ] Confirm official email address before including it in structured data or marking it as verified.
+- [ ] 
 - [ ] Confirm the official registered institutional name and street/postal address before publishing legal identity claims.
 - [ ] Domain purchase, Google Search Console and Google Business Profile require the school's/owner's account and authorization.
+
+
+## Corrections from previously user-confirmed details
+- [x] School email is **bithat.info@gmail.com** (user corrected the earlier Trust email and the assistant's mistaken info.bithatschool@gmail.com address). Homepage contact links and School JSON-LD now use the correct school email.
+- [x] Boys Campus winter timings were previously confirmed by the user as **8:00 AM–2:15 PM**. Restored this information; summer timings remain unconfirmed.
+- [x] Boys Hostel is for students from **Class 5 onward**, with **limited seats**; the public copy now reflects this while asking families to check current availability.
+- [x] Boys Campus admissions are **Class 2–12**; regular admissions around the new academic session, with inquiries open throughout the year. This previously supplied information remains on the page.
+- [x] Campus location: **Rajoa Sadat, Tehsil & District Chiniot, Punjab, Pakistan**; published pin 31.6345047, 72.9705173 (Plus Code JXMC+R6).
