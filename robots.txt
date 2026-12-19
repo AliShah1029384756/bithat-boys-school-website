@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alishah1029384756.github.io/bithat-boys-school-website/sitemap.xml
