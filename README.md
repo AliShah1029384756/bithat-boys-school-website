@@ -16,6 +16,9 @@ An English-language, mobile-first institutional information website for Bi’tha
 - index.html — institutional homepage and school information
 - assets/css/style.css — responsive visual system
 - assets/js/main.js — mobile navigation and accessible school photo lightbox
+- `404.html` — branded not-found page
+- `robots.txt` and `sitemap.xml` — crawler guidance and public page discovery
+- Mobile quick-contact bar — call, WhatsApp and directions
 - assets/images/ — school identity assets
 - data/notices.json — reserved for a future structured notices workflow; current notices are maintained in index.html
 - data/results.json — empty, disabled results data pending school approval; no student records are published
