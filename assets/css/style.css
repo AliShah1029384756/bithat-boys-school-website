@@ -427,3 +427,24 @@ body.lightbox-open{overflow:hidden}
 @media(max-width:650px){
  .site-header .primary-nav{top:70px}
 }
+
+
+/* Separate educational network and concise Trust information pages */
+.schools-page-hero{background:var(--cream);padding:clamp(58px,8vw,92px) 0 56px}
+.schools-page-hero h1{font:800 clamp(40px,6vw,68px)/1.05 var(--display);letter-spacing:-.055em;color:var(--forest);margin:16px 0}
+.schools-page-hero h1 em{font:italic 400 1em var(--serif);color:#899b6c}
+.schools-page-hero .container>p:not(.eyebrow){max-width:690px;color:#68756d;font-size:14px;line-height:1.9}
+.schools-page-links{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:26px}
+.schools-page .trust-network-section{padding-top:62px}
+.schools-page-note{background:var(--cream);padding:24px 0}
+.schools-page-note p{margin:0;color:#68756d;font-size:12px;line-height:1.8}
+.schools-page-note a{color:var(--forest);font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.trust-info-page .trust-brief-hero h1{max-width:850px}
+.trust-info-page .trust-page-intro{min-height:0}
+@media(max-width:760px){
+ .schools-page-hero{padding:58px 0 42px}
+ .schools-page-hero h1{font-size:clamp(37px,9vw,48px)}
+ .schools-page-hero .container>p:not(.eyebrow){font-size:12px}
+ .schools-page-links{gap:14px}
+ .schools-page .trust-network-section{padding-top:48px}
+}
