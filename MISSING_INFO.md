@@ -6,7 +6,7 @@ This file separates confirmed information from details that still require the sc
 
 - **School:** Bi’that Boys Higher Secondary School, Rajoa Sadat, Tehsil & District Chiniot, Punjab, Pakistan.
 - **School phone / WhatsApp:** +92 318 7408699.
-- **School email:** bithat.info@gmail.com.
+- **School email:** info.bithatschool@gmail.com.
 - **Official school Facebook:** https://www.facebook.com/Bithat.school/.
 - **Boys Campus map pin:** 31.6345047, 72.9705173 (Plus Code JXMC+R6).
 - **Boys Campus admissions:** Class 2–12.
